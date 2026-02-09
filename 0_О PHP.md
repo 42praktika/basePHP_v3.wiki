@@ -11,7 +11,7 @@
 
 ![img_1.png](Assets/img_1.png)
 
-![meme1.png](Assets/meme1.png)
+![meme1.png](Assets/meme1.jpg)
 
 ## Особенности PHP
 - Это интерпретируемый язык
