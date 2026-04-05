@@ -7,7 +7,7 @@
 4. [Формы и сессии](4_Формы%20и%20сессии)
 5. [ООП](5_ООП)
 6. [ООП(продолжение)](6_ООП_2)
-7. [Composer и структура приложения](7_Composer%20и%20стуктура%20приложения)
+7. [Composer и структура приложения](7_Composer%20и%20структура%20приложения)
 
 ***
 * [Табличка с курсом](https://docs.google.com/spreadsheets/d/18LAveOVxOvS-EA4JYci34kmkwPCjk62hej3PiAfXWhs/edit?usp=sharing)
