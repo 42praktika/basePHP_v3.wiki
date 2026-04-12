@@ -8,6 +8,7 @@
 5. [ООП](5_ООП)
 6. [ООП(продолжение)](6_ООП_2)
 7. [Composer и обработка ошибок](7_Composer%20и%20обработка%20ошибок)
+8. [Базы данных в PHP](8_Работа%20с%20базами%20данных%20в%20PHP)
 
 ***
 * [Табличка с курсом](https://docs.google.com/spreadsheets/d/18LAveOVxOvS-EA4JYci34kmkwPCjk62hej3PiAfXWhs/edit?usp=sharing)
