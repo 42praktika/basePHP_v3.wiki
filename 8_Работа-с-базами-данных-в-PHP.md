@@ -36,7 +36,6 @@ PHP Data Object (PDO) - встроенное расширение PHP, пред�
 ```ini
 ;sqlite
 extension = pdo_sqlite
-extension = sqlite3
 
 ;MySQL
 extension = pdo_mysql
@@ -52,6 +51,8 @@ extension = pdo_pgsql
 phpinfo();
 ```
 (искать в выводе название модуля, например, pdo_sqlite)
+
+В списке можно найти и более специфичные драйверы, например, mysqli, pgsql и sqlite3 - они популярны для соответствующих баз данных, но не поддерживают PDO, поэтому не настолько популярны и в рамках курса мы их рассматривать не будем.
 
 ### Подключение к SQLite
 
