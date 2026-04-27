@@ -301,9 +301,16 @@ composer require --dev squizlabs/php_codesniffer
 ```
 
 Последнее можно заменить на 
-```
+```bash
 php phpcs.phar --standard=PSR12 src/
+```
+
+Для Windows сразу создаётся пакетный файл: 
+```cmd
+vendor\squizlabs\php_codesniffer\bin\phpcs.bat --standard=PSR12 index.php
 ```
 
 или настроить анализ в IDE (PHPStorm точно умеет: 
 File → Settings → PHP → Quality Tools → PHP_CodeSniffer)
+
+Кроме phpcs можно использовать скрипт phpcbf с теми же параметрами для автоматического исправления
