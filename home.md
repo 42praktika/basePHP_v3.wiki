@@ -19,3 +19,4 @@
 * [Табличка с курсом](https://docs.google.com/spreadsheets/d/18LAveOVxOvS-EA4JYci34kmkwPCjk62hej3PiAfXWhs/edit?usp=sharing)
 * [Основы работы с git](git)
 * [Установка окружения](php)
+* [Требования к проекту](Требования-к-семестровому-проекту)
